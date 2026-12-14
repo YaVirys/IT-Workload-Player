@@ -43,3 +43,10 @@ $f = Join-Path ([Environment]::GetFolderPath('Desktop')) 'ITWorkload-Player-Setu
 ```powershell
 .\publish\ITWorkload.MediaAgent.exe --self-test
 ```
+
+
+## Ограничения проверенного выпуска 2.0.1
+
+Автономный пакет включает .NET 8.0.34. Поддержка .NET 8 завершилась 10.11.2026; требуется переход на поддерживаемую .NET 10 LTS. Сроки поддержки: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core.
+
+Установщик не подписан цифровой подписью издателя. SHA-256 подтверждает соответствие скачанного файла опубликованному пакету и не заменяет подпись издателя.
