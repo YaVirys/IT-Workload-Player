@@ -68,7 +68,7 @@ public sealed class PlayerApplication : Forms.ApplicationContext
         try
         {
             await bridge.Start(settings.Origin, settings.Key);
-            window.SetRunning(true, "Плеер работает в фоне", "Теперь нажмите «Подключить сайт». Окно можно закрыть — значок останется возле часов.");
+            window.SetRunning(true, "Плеер работает в фоне", "Теперь нажмите «Подключить сайт». Окно можно закрыть — значок останется в системном трее.");
             pause.Text = "Приостановить";
             tray.Text = "Плеер IT Workload · работает";
         }

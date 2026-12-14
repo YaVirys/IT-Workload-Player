@@ -1,4 +1,4 @@
-﻿Unicode true
+Unicode true
 !include "MUI2.nsh"
 !include "LogicLib.nsh"
 !include "Sections.nsh"
@@ -13,10 +13,10 @@ SetCompressor /SOLID lzma
 SetCompressorDictSize 32
 SetOverwrite on
 BrandingText "IT Workload · Плеер Windows"
-VIProductVersion "2.0.0.0"
+VIProductVersion "2.0.1.0"
 VIAddVersionKey /LANG=1049 "ProductName" "Плеер IT Workload"
 VIAddVersionKey /LANG=1049 "FileDescription" "Установка плеера IT Workload"
-VIAddVersionKey /LANG=1049 "FileVersion" "2.0.0"
+VIAddVersionKey /LANG=1049 "FileVersion" "2.0.1"
 VIAddVersionKey /LANG=1049 "LegalCopyright" "IT Workload"
 !define MUI_ABORTWARNING
 !define MUI_ICON "media.ico"
@@ -61,7 +61,7 @@ Section "Плеер Windows (обязательно)" SEC_MAIN
   FileClose $0
   WriteUninstaller "$INSTDIR\Uninstall.exe"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "DisplayName" "Плеер IT Workload"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "DisplayVersion" "2.0.0"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "DisplayVersion" "2.0.1"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "Publisher" "IT Workload"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\ITWorkloadMedia" "DisplayIcon" "$INSTDIR\ITWorkload.MediaAgent.exe"
@@ -84,7 +84,7 @@ Section "-Ярлык в меню Пуск"
 SectionEnd
 
 !insertmacro MUI_FUNCTION_DESCRIPTION_BEGIN
-  !insertmacro MUI_DESCRIPTION_TEXT ${SEC_MAIN} "Приложение с настройками и значком возле часов. Работает в вашей учётной записи Windows."
+  !insertmacro MUI_DESCRIPTION_TEXT ${SEC_MAIN} "Приложение с настройками и значком в системном трее. Работает в вашей учётной записи Windows."
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC_STARTUP} "Тихий запуск в фоне после входа в Windows. Консоль открывать не нужно."
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC_DESKTOP} "Открывает настройки плеера двойным щелчком."
 !insertmacro MUI_FUNCTION_DESCRIPTION_END

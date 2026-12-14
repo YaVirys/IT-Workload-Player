@@ -11,7 +11,7 @@ Windows 10 2004 (build 19041) или новее / Windows 11, x64. Права а
 PowerShell: скачать установщик на рабочий стол и проверить SHA-256:
 
 ```powershell
-$f = Join-Path ([Environment]::GetFolderPath('Desktop')) 'ITWorkload-Player-Setup.exe'; Invoke-WebRequest -UseBasicParsing 'https://github.com/YaVirys/IT-Workload-Player/releases/download/v2.0.0/ITWorkload-Player-Setup.exe' -OutFile $f; if ((Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash -ne '07A7E736FD0F8FE11F1A671E94E006EABC8C907D609D610862E9E22C5E7BB101') { throw 'SHA-256 mismatch' }
+$f = Join-Path ([Environment]::GetFolderPath('Desktop')) 'ITWorkload-Player-Setup.exe'; Invoke-WebRequest -UseBasicParsing 'https://github.com/YaVirys/IT-Workload-Player/releases/download/v2.0.1/ITWorkload-Player-Setup.exe' -OutFile $f; if ((Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash -ne 'DA4AECCEBD7460C91952E038252C445A03AE1AA18A9D611E595048DD56A8C77D') { throw 'SHA-256 mismatch' }
 ```
 
 После выполнения команды откройте скачанный файл на рабочем столе.

@@ -75,7 +75,7 @@ public sealed class PlayerForm : Forms.Form
         var actions = new Forms.FlowLayoutPanel { AutoSize = true, WrapContents = true, Margin = Forms.Padding.Empty };
         actions.Controls.Add(pair); actions.Controls.Add(apply); actions.Controls.Add(toggle);
         Row(actions);
-        var help = TextLabel("Нажмите «Подключить сайт»: браузер откроется с готовым подключением. Если он запросит доступ к этому устройству — разрешите.\n\nЗакрытие этого окна оставляет плеер работать возле часов.", 10);
+        var help = TextLabel("Нажмите «Подключить сайт»: браузер откроется с готовым подключением. Если он запросит доступ к этому устройству — разрешите.\n\nЗакрытие этого окна оставляет плеер работать в системном трее.", 10);
         help.MaximumSize = new Drawing.Size(570, 0);
         Row(help);
         var secondary = new Forms.FlowLayoutPanel { AutoSize = true, WrapContents = true };
